@@ -16,12 +16,29 @@
    "year": 1853,
    "months": "IX",
    "by": "pe-pan"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1892,
+   "months": "VII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "page": "fol. 47",
+   "by": "bammalus"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

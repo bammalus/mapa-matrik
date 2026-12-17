@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ad2699f2-9567-4554-aaf2-6d6141c30144",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ad2699f2-9567-4554-aaf2-6d6141c30144",
+ "signature": "47-15",
+ "parish": "Hořice",
+ "records": {
+  "Z": "1738–1784"
+ },
+ "scans": 457,
+ "points": [
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1750,
+   "months": "V",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

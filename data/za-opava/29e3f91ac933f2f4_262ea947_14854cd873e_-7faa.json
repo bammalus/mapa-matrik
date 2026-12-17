@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:262ea947:14854cd873e:-7faa",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:262ea947:14854cd873e:-7faa",
+ "signature": "Ch VI 31",
+ "parish": "Litovel",
+ "records": {
+  "O": "1879–1932",
+  "iO": "1879–1932"
+ },
+ "scans": 479,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1898,
+   "months": "X",
+   "place": "město",
+   "page": "fol. 74",
+   "by": "bammalus"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1901,
+   "months": "II",
+   "place": "město",
+   "by": "bammalus"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1902,
+   "place": "město",
+   "page": "fol. 88",
+   "by": "bammalus"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1905,
+   "months": "VIII",
+   "place": "město",
+   "page": "fol. 107",
+   "by": "bammalus"
+  },
+  {
+   "scan": 465,
+   "type": "O",
+   "year": 1903,
+   "place": "Uničovské předměstí",
+   "by": "bammalus"
+  },
+  {
+   "scan": 476,
+   "type": "iO",
+   "letters": "S",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

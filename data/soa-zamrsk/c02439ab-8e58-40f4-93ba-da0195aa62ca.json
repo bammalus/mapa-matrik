@@ -12,6 +12,13 @@
  "scans": 237,
  "points": [
   {
+   "scan": 54,
+   "type": "N",
+   "year": 1769,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
    "scan": 70,
    "type": "N",
    "year": 1771,
@@ -26,11 +33,46 @@
    "by": "vmachek"
   },
   {
+   "scan": 76,
+   "type": "N",
+   "year": 1772,
+   "months": "XII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1773,
+   "months": "I",
+   "by": "bammalus"
+  },
+  {
    "scan": 84,
    "type": "N",
    "year": 1773,
    "months": "XII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1774,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1779,
+   "months": "VI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1779,
+   "months": "X",
+   "by": "bammalus"
   }
  ],
  "sources": [
@@ -41,6 +83,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

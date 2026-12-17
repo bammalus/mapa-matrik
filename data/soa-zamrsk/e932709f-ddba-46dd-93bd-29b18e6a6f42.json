@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e932709f-ddba-46dd-93bd-29b18e6a6f42",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e932709f-ddba-46dd-93bd-29b18e6a6f42",
+ "signature": "148-2",
+ "parish": "Smidary",
+ "records": {
+  "N": "1694–1735"
+ },
+ "scans": 584,
+ "points": [
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1703,
+   "months": "IV",
+   "by": "bammalus"
+  },
+  {
+   "scan": 255,
+   "type": "N",
+   "year": 1705,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 378,
+   "type": "N",
+   "year": 1713,
+   "months": "XII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 395,
+   "type": "N",
+   "year": 1715,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 568,
+   "type": "N",
+   "year": 1733,
+   "months": "III",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

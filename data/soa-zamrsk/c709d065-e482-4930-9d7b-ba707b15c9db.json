@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c709d065-e482-4930-9d7b-ba707b15c9db",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c709d065-e482-4930-9d7b-ba707b15c9db",
+ "signature": "47-6258",
+ "parish": "Hořice",
+ "records": {
+  "O": "1883–1912"
+ },
+ "scans": 502,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 115,
+   "type": "O",
+   "place": "Město Hořice",
+   "page": "111",
+   "by": "bammalus"
+  },
+  {
+   "scan": 227,
+   "type": "O",
+   "place": "Město Hořice",
+   "page": "224",
+   "by": "bammalus"
+  },
+  {
+   "scan": 232,
+   "type": "O",
+   "place": "Město Hořice",
+   "page": "229",
+   "by": "bammalus"
+  },
+  {
+   "scan": 232,
+   "type": "O",
+   "year": 1897,
+   "months": "XI",
+   "place": "Město Hořice",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

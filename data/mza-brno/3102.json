@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3102",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3102",
+ "signature": "257",
+ "parish": "Deštná",
+ "records": {
+  "N": "1787–1839"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "place": "Deštná",
+   "by": "bammalus"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1808,
+   "year_to": 1809,
+   "place": "Deštná",
+   "page": "47–48",
+   "by": "bammalus"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1809,
+   "months": "VI",
+   "place": "Deštná",
+   "by": "bammalus"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "place": "Rumberk",
+   "by": "bammalus"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "place": "Horní Smržov",
+   "by": "bammalus"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "place": "Dolní Smržov",
+   "by": "bammalus"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "place": "Bahna",
+   "by": "bammalus"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "place": "Horákova Lhota",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

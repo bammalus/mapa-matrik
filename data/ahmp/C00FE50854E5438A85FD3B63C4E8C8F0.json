@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "C00FE50854E5438A85FD3B63C4E8C8F0",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=C00FE50854E5438A85FD3B63C4E8C8F0",
+ "signature": "TRS Z 5",
+ "parish": "Praha Nové Město – Nejsvětější Trojice ve Spálené",
+ "records": {
+  "Z": "1879–1915"
+ },
+ "scans": 321,
+ "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1881,
+   "months": "I",
+   "page": "fol. 16",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

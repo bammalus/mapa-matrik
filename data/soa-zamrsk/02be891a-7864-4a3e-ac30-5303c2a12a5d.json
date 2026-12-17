@@ -103,6 +103,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 68,
+   "type": "N",
+   "year": 1817,
+   "months": "VI",
+   "by": "bammalus"
+  },
+  {
    "scan": 79,
    "type": "N",
    "place": "České Meziříčí",
@@ -171,6 +178,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

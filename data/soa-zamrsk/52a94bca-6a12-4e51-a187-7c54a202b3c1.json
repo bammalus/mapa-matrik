@@ -220,12 +220,23 @@
    "year": 1730,
    "months": "V–VI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1755,
+   "months": "IV",
+   "by": "bammalus"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

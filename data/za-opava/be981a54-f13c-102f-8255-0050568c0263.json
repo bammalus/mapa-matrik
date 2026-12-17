@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be981a54-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be981a54-f13c-102f-8255-0050568c0263",
+ "signature": "Zá IX 11",
+ "parish": "Zvole",
+ "records": {
+  "O": "1855–1882"
+ },
+ "scans": 186,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1867,
+   "year_to": 1868,
+   "place": "Skalička",
+   "by": "bammalus"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1869,
+   "months": "IV",
+   "place": "Skalička",
+   "year_to": 1871,
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

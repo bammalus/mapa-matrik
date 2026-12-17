@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "D8571F6FE5A6419A99C2B04C7EDBBD12",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=D8571F6FE5A6419A99C2B04C7EDBBD12",
+ "signature": "TRS O 5",
+ "parish": "Praha Nové Město – Nejsvětější Trojice ve Spálené",
+ "records": {
+  "O": "1866–1883"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1868,
+   "months": "VII",
+   "page": "33",
+   "by": "bammalus"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "page": "56",
+   "by": "bammalus"
+  },
+  {
+   "scan": 305,
+   "type": "iO",
+   "letters": "E",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

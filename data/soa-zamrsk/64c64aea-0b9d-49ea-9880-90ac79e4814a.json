@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "64c64aea-0b9d-49ea-9880-90ac79e4814a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/64c64aea-0b9d-49ea-9880-90ac79e4814a",
+ "signature": "101-11",
+ "parish": "Miletín",
+ "records": {
+  "N": "1809–1859"
+ },
+ "scans": 192,
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1813,
+   "months": "IV",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

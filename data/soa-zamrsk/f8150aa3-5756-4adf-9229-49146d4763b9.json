@@ -93,6 +93,13 @@
    "year": 1810,
    "year_to": 1811,
    "by": "pe-pan"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1816,
+   "months": "XI",
+   "by": "bammalus"
   }
  ],
  "sources": [
@@ -103,6 +110,10 @@
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

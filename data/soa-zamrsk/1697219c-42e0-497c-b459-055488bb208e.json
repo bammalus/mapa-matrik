@@ -200,6 +200,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 61,
+   "type": "N",
+   "year": 1817,
+   "months": "VII",
+   "by": "bammalus"
+  },
+  {
    "scan": 70,
    "type": "N",
    "year": 1819,
@@ -246,6 +253,20 @@
    "year": 1829,
    "page": "247",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1831,
+   "months": "I",
+   "by": "bammalus"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1832,
+   "months": "IV",
+   "by": "bammalus"
   },
   {
    "scan": 152,
@@ -302,6 +323,10 @@
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

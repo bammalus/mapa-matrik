@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a81863ec-ae2f-4ca3-9ac1-aeecb9c9904e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a81863ec-ae2f-4ca3-9ac1-aeecb9c9904e",
+ "signature": "8123",
+ "parish": "Hradec Králové (CČS)",
+ "records": {
+  "iZ": "1927–1934"
+ },
+ "scans": 106,
+ "points": [
+  {
+   "scan": 90,
+   "type": "Z",
+   "page": "168",
+   "by": "bammalus"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "page": "176",
+   "by": "bammalus"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1933,
+   "months": "VII",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

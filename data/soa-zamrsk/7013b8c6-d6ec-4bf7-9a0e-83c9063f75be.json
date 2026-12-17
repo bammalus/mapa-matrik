@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7013b8c6-d6ec-4bf7-9a0e-83c9063f75be",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7013b8c6-d6ec-4bf7-9a0e-83c9063f75be",
+ "signature": "148-3625",
+ "parish": "Smidary",
+ "records": {
+  "N": "1861–1873"
+ },
+ "scans": 380,
+ "points": [
+  {
+   "scan": 241,
+   "type": "N",
+   "year": 1861,
+   "months": "X",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

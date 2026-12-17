@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4578",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4578",
+ "signature": "4599",
+ "parish": "Slavičín",
+ "records": {
+  "N": "1858–1899"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1863,
+   "months": "I",
+   "page": "8",
+   "by": "bammalus"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1894,
+   "months": "II",
+   "page": "75",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

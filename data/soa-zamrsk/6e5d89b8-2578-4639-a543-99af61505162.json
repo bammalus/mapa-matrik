@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6e5d89b8-2578-4639-a543-99af61505162",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6e5d89b8-2578-4639-a543-99af61505162",
+ "signature": "M-19 2287",
+ "parish": "Bradlné",
+ "records": {
+  "Z": "1791–1819"
+ },
+ "scans": 54,
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1795,
+   "months": "III",
+   "by": "bammalus"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1817,
+   "months": "VII",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

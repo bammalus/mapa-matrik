@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "82f4f612-8a08-4d68-b8ab-7bd3ac0268b1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/82f4f612-8a08-4d68-b8ab-7bd3ac0268b1",
+ "signature": "101-13",
+ "parish": "Miletín",
+ "records": {
+  "O": "1787–1864"
+ },
+ "scans": 96,
+ "points": [
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1793,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1796,
+   "months": "XI",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "efa0e018-ee28-445b-bf84-aabccc15c0e1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/efa0e018-ee28-445b-bf84-aabccc15c0e1",
+ "signature": "116-6713",
+ "parish": "Nový Hradec Králové",
+ "records": {
+  "N": "1895–1920",
+  "O": "1895–1920"
+ },
+ "scans": 451,
+ "points": [
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1911,
+   "months": "XII",
+   "page": "579–580",
+   "by": "bammalus"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "page": "733–734",
+   "by": "bammalus"
+  },
+  {
+   "scan": 331,
+   "type": "N",
+   "year": 1913,
+   "months": "V",
+   "by": "bammalus"
+  },
+  {
+   "scan": 376,
+   "type": "N",
+   "year": 1917,
+   "months": "I",
+   "page": "827–828",
+   "by": "bammalus"
+  },
+  {
+   "scan": 435,
+   "type": "iN",
+   "letters": "M",
+   "by": "bammalus"
+  },
+  {
+   "scan": 437,
+   "type": "iN",
+   "letters": "N–O",
+   "by": "bammalus"
+  },
+  {
+   "scan": 438,
+   "type": "iN",
+   "letters": "P",
+   "by": "bammalus"
+  },
+  {
+   "scan": 440,
+   "type": "iN",
+   "letters": "R",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

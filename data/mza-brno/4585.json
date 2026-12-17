@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4585",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4585",
+ "signature": "4610",
+ "parish": "Slavičín",
+ "records": {
+  "O": "1864–1899"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1882,
+   "months": "VI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 63,
+   "type": "iO",
+   "letters": "B",
+   "year": 1867,
+   "year_to": 1894,
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

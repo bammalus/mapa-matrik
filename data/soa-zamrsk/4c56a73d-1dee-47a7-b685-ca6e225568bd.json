@@ -56,6 +56,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 46,
+   "type": "O",
+   "year": 1840,
+   "months": "VIII",
+   "by": "bammalus"
+  },
+  {
    "scan": 113,
    "type": "O",
    "place": "Králova Lhota",
@@ -73,6 +80,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

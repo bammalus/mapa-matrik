@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4583",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4583",
+ "signature": "4607",
+ "parish": "Slavičín",
+ "records": {
+  "O": "1837–1863"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1838,
+   "months": "V",
+   "place": "Slavičín",
+   "by": "bammalus"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1847,
+   "months": "I",
+   "place": "Slavičín",
+   "by": "bammalus"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1856,
+   "months": "I",
+   "place": "Slavičín",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

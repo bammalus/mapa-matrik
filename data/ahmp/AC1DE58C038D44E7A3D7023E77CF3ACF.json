@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "AC1DE58C038D44E7A3D7023E77CF3ACF",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=AC1DE58C038D44E7A3D7023E77CF3ACF",
+ "signature": "TRS N 7",
+ "parish": "Praha Nové Město – Nejsvětější Trojice ve Spálené",
+ "records": {
+  "N": "1845–1851"
+ },
+ "scans": 281,
+ "points": [
+  {
+   "scan": 62,
+   "type": "N",
+   "page": "54",
+   "by": "bammalus"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1846,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
+   "scan": 250,
+   "type": "iN",
+   "letters": "A",
+   "by": "bammalus"
+  },
+  {
+   "scan": 255,
+   "type": "iN",
+   "letters": "E",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

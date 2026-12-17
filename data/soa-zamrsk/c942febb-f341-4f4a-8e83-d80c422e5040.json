@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c942febb-f341-4f4a-8e83-d80c422e5040",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c942febb-f341-4f4a-8e83-d80c422e5040",
+ "signature": "119-1",
+ "parish": "Olešnice v Orlických horách",
+ "records": {
+  "N": "1767–1857",
+  "O": "1767–1857",
+  "Z": "1767–1857"
+ },
+ "scans": 462,
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1784,
+   "months": "VII",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

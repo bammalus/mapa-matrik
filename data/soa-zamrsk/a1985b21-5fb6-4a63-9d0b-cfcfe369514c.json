@@ -20,6 +20,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1810,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
    "scan": 8,
    "type": "O",
    "year": 1810,
@@ -27,6 +34,13 @@
    "months": "XI–II",
    "page": "6–7",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1813,
+   "months": "II",
+   "by": "bammalus"
   },
   {
    "scan": 20,
@@ -42,6 +56,20 @@
    "months": "II",
    "page": "58–59",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1834,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1835,
+   "months": "V",
+   "by": "bammalus"
   }
  ],
  "sources": [
@@ -52,6 +80,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

@@ -14,6 +14,41 @@
  "scans": 433,
  "points": [
   {
+   "scan": 17,
+   "type": "N",
+   "year": 1718,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1728,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1745,
+   "months": "VI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1750,
+   "months": "III",
+   "by": "bammalus"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1752,
+   "months": "V",
+   "by": "bammalus"
+  },
+  {
    "scan": 183,
    "type": "N",
    "year": 1756,
@@ -91,6 +126,34 @@
    "by": "vmachek"
   },
   {
+   "scan": 220,
+   "type": "N",
+   "year": 1761,
+   "months": "XII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1764,
+   "months": "IX",
+   "by": "bammalus"
+  },
+  {
+   "scan": 264,
+   "type": "O",
+   "year": 1716,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 284,
+   "type": "O",
+   "year": 1737,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
    "scan": 298,
    "type": "O",
    "year": 1752,
@@ -126,6 +189,55 @@
    "type": "O",
    "year": 1758,
    "by": "vmachek"
+  },
+  {
+   "scan": 341,
+   "type": "Z",
+   "year": 1716,
+   "months": "III",
+   "by": "bammalus"
+  },
+  {
+   "scan": 356,
+   "type": "Z",
+   "year": 1730,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 358,
+   "type": "Z",
+   "year": 1733,
+   "months": "IX",
+   "by": "bammalus"
+  },
+  {
+   "scan": 377,
+   "type": "Z",
+   "year": 1750,
+   "months": "VI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 379,
+   "type": "Z",
+   "year": 1752,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 394,
+   "type": "Z",
+   "year": 1758,
+   "months": "VII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 411,
+   "type": "Z",
+   "year": 1762,
+   "months": "XII",
+   "by": "bammalus"
   }
  ],
  "sources": [
@@ -140,6 +252,10 @@
   {
    "by": "vmachek",
    "date": "2026-12-14"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

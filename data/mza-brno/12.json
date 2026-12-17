@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12",
+ "signature": "493",
+ "parish": "Letovice",
+ "records": {
+  "O": "1873–1931"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 1,
+   "type": "O",
+   "place": "Babolky",
+   "by": "bammalus"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "place": "Slatinka",
+   "by": "bammalus"
+  },
+  {
+   "scan": 287,
+   "type": "O",
+   "place": "Vranová",
+   "by": "bammalus"
+  },
+  {
+   "scan": 294,
+   "type": "O",
+   "year": 1894,
+   "months": "VI",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

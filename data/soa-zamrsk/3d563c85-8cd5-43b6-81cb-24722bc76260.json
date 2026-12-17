@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3d563c85-8cd5-43b6-81cb-24722bc76260",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3d563c85-8cd5-43b6-81cb-24722bc76260",
+ "signature": "116-11",
+ "parish": "Nový Hradec Králové",
+ "records": {
+  "N": "1838–1873"
+ },
+ "scans": 126,
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "page": "26",
+   "by": "bammalus"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "page": "55",
+   "by": "bammalus"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1853,
+   "months": "V",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

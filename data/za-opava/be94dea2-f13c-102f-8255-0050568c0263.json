@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94dea2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94dea2-f13c-102f-8255-0050568c0263",
+ "signature": "Mh III 5",
+ "parish": "Bouzov",
+ "records": {
+  "N": "1842–1859"
+ },
+ "scans": 273,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1849,
+   "months": "IV",
+   "place": "Bouzov",
+   "page": "40–41",
+   "by": "bammalus"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1849,
+   "months": "V–XI",
+   "place": "Bouzov",
+   "page": "42–43",
+   "by": "bammalus"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1849,
+   "months": "XI–XII",
+   "place": "Bouzov",
+   "page": "44–45",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

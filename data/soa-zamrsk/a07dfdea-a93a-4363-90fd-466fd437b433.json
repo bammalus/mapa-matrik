@@ -67,6 +67,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 201,
+   "type": "N",
+   "year": 1768,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
    "scan": 230,
    "type": "N",
    "year": 1771,
@@ -134,6 +141,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

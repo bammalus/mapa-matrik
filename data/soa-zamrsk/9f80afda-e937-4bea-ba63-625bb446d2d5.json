@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 9,
+   "type": "Z",
+   "year": 1840,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
    "scan": 21,
    "type": "Z",
    "year": 1844,
@@ -78,6 +85,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

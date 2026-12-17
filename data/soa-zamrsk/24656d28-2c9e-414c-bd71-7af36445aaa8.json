@@ -58,12 +58,23 @@
    "year": 1842,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1856,
+   "months": "IX",
+   "by": "bammalus"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

@@ -29,10 +29,55 @@
    "by": "vmachek"
   },
   {
+   "scan": 175,
+   "type": "N",
+   "year": 1747,
+   "months": "I",
+   "page": "342",
+   "by": "bammalus"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1748,
+   "months": "VII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1749,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1749,
+   "months": "XII",
+   "by": "bammalus"
+  },
+  {
    "scan": 199,
    "type": "N",
    "year": 1750,
    "by": "vmachek"
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1750,
+   "months": "VIII",
+   "page": "399",
+   "by": "bammalus"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1751,
+   "months": "IX",
+   "page": "421",
+   "by": "bammalus"
   },
   {
    "scan": 215,
@@ -60,6 +105,29 @@
    "type": "N",
    "year": 1754,
    "by": "vmachek"
+  },
+  {
+   "scan": 313,
+   "type": "N",
+   "year": 1759,
+   "months": "I",
+   "page": "616",
+   "by": "bammalus"
+  },
+  {
+   "scan": 315,
+   "type": "N",
+   "year": 1759,
+   "months": "III",
+   "by": "bammalus"
+  },
+  {
+   "scan": 324,
+   "type": "N",
+   "year": 1759,
+   "months": "XII",
+   "page": "639",
+   "by": "bammalus"
   }
  ],
  "sources": [
@@ -70,6 +138,10 @@
   {
    "by": "petriczech",
    "date": "2026-12-08"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

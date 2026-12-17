@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "kind": "census",
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0f156ddf-00f8-4568-a0e2-aaa85ea5e804",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0f156ddf-00f8-4568-a0e2-aaa85ea5e804",
+ "signature": "poř. č. 133",
+ "parish": "Třebeš",
+ "places": [
+  "Třebeš"
+ ],
+ "place_codes": {
+  "Třebeš": 409847
+ },
+ "years": "1869–1870",
+ "scans": 141,
+ "points": [
+  {
+   "scan": 3,
+   "house": "1",
+   "by": "bammalus"
+  },
+  {
+   "scan": 40,
+   "house": "15",
+   "by": "bammalus"
+  },
+  {
+   "scan": 70,
+   "house": "26",
+   "by": "bammalus"
+  },
+  {
+   "scan": 85,
+   "house": "29",
+   "by": "bammalus"
+  },
+  {
+   "scan": 88,
+   "house": "31",
+   "by": "bammalus"
+  },
+  {
+   "scan": 92,
+   "house": "32",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

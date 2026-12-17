@@ -18,6 +18,20 @@
    "by": "pe-pan"
   },
   {
+   "scan": 161,
+   "type": "Z",
+   "year": 1844,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1849,
+   "months": "VIII",
+   "by": "bammalus"
+  },
+  {
    "scan": 170,
    "type": "Z",
    "year": 1787,
@@ -57,6 +71,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

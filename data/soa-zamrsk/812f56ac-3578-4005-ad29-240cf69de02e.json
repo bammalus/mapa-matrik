@@ -101,6 +101,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 39,
+   "type": "N",
+   "year": 1752,
+   "months": "IX",
+   "by": "bammalus"
+  },
+  {
    "scan": 54,
    "type": "N",
    "year": 1754,
@@ -657,6 +664,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9401",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9401",
+ "signature": "11317",
+ "parish": "Bojkovice",
+ "records": {
+  "O": "1707–1816"
+ },
+ "points": [
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1749,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1750,
+   "months": "VI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1753,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 204,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 219,
+   "type": "O",
+   "year": 1782,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 271,
+   "type": "O",
+   "year": 1814,
+   "months": "XI",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

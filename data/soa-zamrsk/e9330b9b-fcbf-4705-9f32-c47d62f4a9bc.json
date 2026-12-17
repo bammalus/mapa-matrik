@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e9330b9b-fcbf-4705-9f32-c47d62f4a9bc",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e9330b9b-fcbf-4705-9f32-c47d62f4a9bc",
+ "signature": "47-9334",
+ "parish": "Hořice",
+ "records": {
+  "iZ": "1898–1946"
+ },
+ "scans": 197,
+ "points": [
+  {
+   "scan": 125,
+   "type": "iZ",
+   "year": 1913,
+   "year_to": 1919,
+   "letters": "P",
+   "by": "bammalus"
+  },
+  {
+   "scan": 127,
+   "type": "iZ",
+   "year": 1919,
+   "year_to": 1934,
+   "letters": "P",
+   "by": "bammalus"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1935,
+   "months": "V",
+   "by": "bammalus"
+  },
+  {
+   "scan": 129,
+   "type": "iZ",
+   "year": 1935,
+   "year_to": 1941,
+   "letters": "P",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

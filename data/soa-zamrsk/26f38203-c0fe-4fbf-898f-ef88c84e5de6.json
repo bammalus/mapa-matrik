@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "kind": "census",
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "26f38203-c0fe-4fbf-898f-ef88c84e5de6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/26f38203-c0fe-4fbf-898f-ef88c84e5de6",
+ "signature": "poř. č. 644",
+ "parish": "Třebeš",
+ "places": [
+  "Třebeš"
+ ],
+ "place_codes": {
+  "Třebeš": 409847
+ },
+ "years": "1921",
+ "scans": 411,
+ "points": [
+  {
+   "scan": 60,
+   "house": "13",
+   "by": "bammalus"
+  },
+  {
+   "scan": 122,
+   "house": "24",
+   "by": "bammalus"
+  },
+  {
+   "scan": 130,
+   "house": "26",
+   "by": "bammalus"
+  },
+  {
+   "scan": 245,
+   "house": "47",
+   "by": "bammalus"
+  },
+  {
+   "scan": 259,
+   "house": "50",
+   "by": "bammalus"
+  },
+  {
+   "scan": 270,
+   "house": "52",
+   "by": "bammalus"
+  },
+  {
+   "scan": 284,
+   "house": "54",
+   "by": "bammalus"
+  },
+  {
+   "scan": 286,
+   "house": "55",
+   "by": "bammalus"
+  },
+  {
+   "scan": 348,
+   "house": "64",
+   "by": "bammalus"
+  },
+  {
+   "scan": 362,
+   "house": "66",
+   "by": "bammalus"
+  },
+  {
+   "scan": 388,
+   "house": "70",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4564",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4564",
+ "signature": "4577",
+ "parish": "Slavičín",
+ "records": {
+  "N": "1671–1735"
+ },
+ "points": [
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1721,
+   "months": "VII",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

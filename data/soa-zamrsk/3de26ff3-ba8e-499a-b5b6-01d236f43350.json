@@ -13,6 +13,24 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "iN",
+   "letters": "B",
+   "by": "bammalus"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "letters": "F",
+   "by": "bammalus"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "letters": "H",
+   "by": "bammalus"
+  },
+  {
    "scan": 24,
    "type": "iN",
    "year": 1765,
@@ -27,6 +45,32 @@
    "year_to": 1782,
    "letters": "L",
    "by": "vmachek"
+  },
+  {
+   "scan": 29,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1778,
+   "letters": "N",
+   "by": "bammalus"
+  },
+  {
+   "scan": 46,
+   "type": "iN",
+   "letters": "Z",
+   "by": "bammalus"
+  },
+  {
+   "scan": 49,
+   "type": "iZ",
+   "letters": "B",
+   "by": "bammalus"
+  },
+  {
+   "scan": 53,
+   "type": "iZ",
+   "letters": "F",
+   "by": "bammalus"
   },
   {
    "scan": 58,
@@ -61,6 +105,18 @@
    "by": "vmachek"
   },
   {
+   "scan": 62,
+   "type": "iZ",
+   "letters": "N",
+   "by": "bammalus"
+  },
+  {
+   "scan": 76,
+   "type": "iO",
+   "letters": "B",
+   "by": "bammalus"
+  },
+  {
    "scan": 85,
    "type": "iO",
    "year": 1765,
@@ -75,6 +131,12 @@
    "year_to": 1814,
    "letters": "M",
    "by": "vmachek"
+  },
+  {
+   "scan": 87,
+   "type": "iO",
+   "letters": "N",
+   "by": "bammalus"
   },
   {
    "scan": 90,
@@ -125,6 +187,14 @@
    "by": "vmachek"
   },
   {
+   "scan": 111,
+   "type": "iO",
+   "year": 1709,
+   "year_to": 1764,
+   "letters": "N",
+   "by": "bammalus"
+  },
+  {
    "scan": 112,
    "type": "iO",
    "year": 1709,
@@ -153,6 +223,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-12"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

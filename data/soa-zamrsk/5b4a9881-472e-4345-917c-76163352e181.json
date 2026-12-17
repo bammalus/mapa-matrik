@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5b4a9881-472e-4345-917c-76163352e181",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5b4a9881-472e-4345-917c-76163352e181",
+ "signature": "5-9",
+ "parish": "Bílá Třemešná",
+ "records": {
+  "O": "1784–1847"
+ },
+ "scans": 171,
+ "points": [
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1793,
+   "months": "XI",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

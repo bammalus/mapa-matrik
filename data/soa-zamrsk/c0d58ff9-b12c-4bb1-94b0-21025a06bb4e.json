@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c0d58ff9-b12c-4bb1-94b0-21025a06bb4e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c0d58ff9-b12c-4bb1-94b0-21025a06bb4e",
+ "signature": "47-8",
+ "parish": "Hořice",
+ "records": {
+  "N": "1840–1851"
+ },
+ "scans": 405,
+ "points": [
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1845,
+   "months": "XI",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

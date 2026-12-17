@@ -13,6 +13,13 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1767,
+   "months": "IV",
+   "by": "bammalus"
+  },
+  {
    "scan": 265,
    "type": "O",
    "year": 1776,
@@ -122,6 +129,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

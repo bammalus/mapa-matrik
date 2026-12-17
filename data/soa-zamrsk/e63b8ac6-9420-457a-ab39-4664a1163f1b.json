@@ -11,6 +11,20 @@
  },
  "points": [
   {
+   "scan": 61,
+   "type": "N",
+   "year": 1799,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1798,
+   "months": "V",
+   "by": "bammalus"
+  },
+  {
    "scan": 288,
    "type": "N",
    "year": 1795,
@@ -23,12 +37,23 @@
    "year": 1808,
    "year_to": 1809,
    "by": "pe-pan"
+  },
+  {
+   "scan": 353,
+   "type": "N",
+   "year": 1801,
+   "months": "XII",
+   "by": "bammalus"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

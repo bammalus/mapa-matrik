@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "72ce871c-0675-4fa3-b792-8d3f7bfe7901",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/72ce871c-0675-4fa3-b792-8d3f7bfe7901",
+ "signature": "116-9343",
+ "parish": "Nový Hradec Králové",
+ "records": {
+  "O": "1873–1942",
+  "iO": "1873–1942"
+ },
+ "scans": 542,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1886,
+   "months": "VIII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1901,
+   "place": "Nový Hradec",
+   "by": "bammalus"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1908,
+   "months": "X",
+   "place": "Nový Hradec",
+   "by": "bammalus"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1915,
+   "place": "Nový Hradec",
+   "by": "bammalus"
+  },
+  {
+   "scan": 247,
+   "type": "O",
+   "year": 1921,
+   "place": "Nový Hradec",
+   "by": "bammalus"
+  },
+  {
+   "scan": 404,
+   "type": "O",
+   "year": 1912,
+   "place": "Třebeš",
+   "by": "bammalus"
+  },
+  {
+   "scan": 465,
+   "type": "O",
+   "year": 1884,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 531,
+   "type": "iO",
+   "letters": "P",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

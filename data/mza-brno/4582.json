@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4582",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4582",
+ "signature": "4606",
+ "parish": "Slavičín",
+ "records": {
+  "O": "1807–1836"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1809,
+   "months": "II",
+   "place": "Divnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1815,
+   "months": "XI",
+   "place": "Divnice",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

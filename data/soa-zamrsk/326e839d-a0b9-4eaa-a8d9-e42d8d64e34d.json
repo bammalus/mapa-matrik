@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "326e839d-a0b9-4eaa-a8d9-e42d8d64e34d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/326e839d-a0b9-4eaa-a8d9-e42d8d64e34d",
+ "signature": "25-3866",
+ "parish": "Dobré",
+ "records": {
+  "O": "1839–1894"
+ },
+ "scans": 101,
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1849,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1860,
+   "months": "VII",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

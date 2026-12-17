@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4593",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4593",
+ "signature": "4627",
+ "parish": "Slavičín",
+ "records": {
+  "Z": "1784–1806"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1791,
+   "months": "IX",
+   "place": "Divnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1795,
+   "months": "VI",
+   "place": "Rokytnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1804,
+   "months": "VIII",
+   "place": "Rokytnice",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

@@ -203,12 +203,31 @@
    "year_to": 1807,
    "place": "Skrchov",
    "by": "theczechr"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "place": "Babolky",
+   "by": "bammalus"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1799,
+   "months": "I",
+   "page": "fol. 3",
+   "place": "Babolky",
+   "by": "bammalus"
   }
  ],
  "sources": [
   {
    "by": "theczechr",
    "date": "2026-12-02"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

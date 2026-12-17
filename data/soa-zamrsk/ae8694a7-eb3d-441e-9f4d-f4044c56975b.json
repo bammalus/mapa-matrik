@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 160,
+   "type": "O",
+   "year": 1882,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
    "scan": 167,
    "type": "O",
    "year": 1868,
@@ -22,6 +29,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

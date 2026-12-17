@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-3a44f116:149f6595163:-7ff0",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-3a44f116:149f6595163:-7ff0",
+ "signature": "Zá I 36",
+ "parish": "Zábřeh na Moravě",
+ "records": {
+  "N": "1901–1917",
+  "iN": "1901–1917"
+ },
+ "scans": 591,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 350,
+   "type": "N",
+   "place": "Krumpach",
+   "page": "44",
+   "by": "bammalus"
+  },
+  {
+   "scan": 392,
+   "type": "N",
+   "year": 1906,
+   "months": "V",
+   "page": "86",
+   "by": "bammalus"
+  },
+  {
+   "scan": 575,
+   "type": "iN",
+   "letters": "M",
+   "by": "bammalus"
+  },
+  {
+   "scan": 582,
+   "type": "iN",
+   "letters": "R",
+   "by": "bammalus"
+  },
+  {
+   "scan": 584,
+   "type": "iN",
+   "letters": "S",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

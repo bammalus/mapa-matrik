@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4566",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4566",
+ "signature": "4579",
+ "parish": "Slavičín",
+ "records": {
+  "N": "1770–1784",
+  "O": "1770–1784",
+  "Z": "1770–1784"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1770,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1770,
+   "by": "bammalus"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1776,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1779,
+   "months": "VII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1770,
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

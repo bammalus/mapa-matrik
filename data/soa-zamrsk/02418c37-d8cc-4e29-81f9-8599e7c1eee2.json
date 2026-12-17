@@ -16,12 +16,23 @@
    "year": 1826,
    "months": "III",
    "by": "pe-pan"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1842,
+   "months": "X",
+   "by": "bammalus"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

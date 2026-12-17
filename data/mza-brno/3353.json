@@ -91,6 +91,19 @@
  ],
  "points": [
   {
+   "scan": 1,
+   "type": "O",
+   "place": "Babolky",
+   "by": "bammalus"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1864,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
    "scan": 35,
    "type": "O",
    "year": 1861,
@@ -119,6 +132,10 @@
   {
    "by": "theczechr",
    "date": "2026-12-01"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

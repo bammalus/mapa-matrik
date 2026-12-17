@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "eb3859b4-44fd-433d-965a-98b7c9e6cbf3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/eb3859b4-44fd-433d-965a-98b7c9e6cbf3",
+ "signature": "24-3944",
+ "parish": "Deštné v Orlických horách",
+ "records": {
+  "Z": "1784–1877"
+ },
+ "scans": 145,
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1787,
+   "months": "V",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

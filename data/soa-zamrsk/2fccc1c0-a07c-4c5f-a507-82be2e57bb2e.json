@@ -64,6 +64,13 @@
  "district": "Rychnov nad Kněžnou",
  "points": [
   {
+   "scan": 7,
+   "type": "N",
+   "year": 1768,
+   "months": "IX",
+   "by": "bammalus"
+  },
+  {
    "scan": 49,
    "type": "N",
    "year": 1773,
@@ -371,6 +378,10 @@
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

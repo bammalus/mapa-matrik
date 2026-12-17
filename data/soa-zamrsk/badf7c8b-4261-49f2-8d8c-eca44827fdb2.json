@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "badf7c8b-4261-49f2-8d8c-eca44827fdb2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/badf7c8b-4261-49f2-8d8c-eca44827fdb2",
+ "signature": "4466",
+ "parish": "Pardubice",
+ "records": {
+  "N": "1870–1890"
+ },
+ "scans": 291,
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1870,
+   "months": "IV",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

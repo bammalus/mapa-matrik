@@ -96,6 +96,12 @@
  ],
  "points": [
   {
+   "scan": 2,
+   "type": "O",
+   "place": "Letovice",
+   "by": "bammalus"
+  },
+  {
    "scan": 51,
    "type": "O",
    "year": 1833,
@@ -136,6 +142,12 @@
    "by": "theczechr"
   },
   {
+   "scan": 169,
+   "type": "O",
+   "place": "Vranová",
+   "by": "bammalus"
+  },
+  {
    "scan": 210,
    "type": "O",
    "year": 1803,
@@ -174,6 +186,19 @@
    "year_to": 1840,
    "place": "Skrchov",
    "by": "theczechr"
+  },
+  {
+   "scan": 227,
+   "type": "O",
+   "place": "Babolky",
+   "by": "bammalus"
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1819,
+   "months": "II",
+   "by": "bammalus"
   }
  ],
  "sources": [
@@ -184,6 +209,10 @@
   {
    "by": "theczechr",
    "date": "2026-12-02"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

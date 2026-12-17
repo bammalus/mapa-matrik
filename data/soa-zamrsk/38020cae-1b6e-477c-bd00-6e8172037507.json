@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 320,
+   "type": "N",
+   "year": 1831,
+   "months": "VIII",
+   "by": "bammalus"
+  },
+  {
    "scan": 458,
    "type": "N",
    "year": 1832,
@@ -37,12 +44,23 @@
    "year": 1822,
    "months": "VIII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 547,
+   "type": "N",
+   "year": 1834,
+   "months": "XII",
+   "by": "bammalus"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

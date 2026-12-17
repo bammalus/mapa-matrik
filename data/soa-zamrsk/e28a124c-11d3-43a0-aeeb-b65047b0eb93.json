@@ -230,6 +230,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 173,
+   "type": "N",
+   "year": 1732,
+   "months": "VIII",
+   "by": "bammalus"
+  },
+  {
    "scan": 177,
    "type": "N",
    "year": 1733,
@@ -283,6 +290,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

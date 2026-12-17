@@ -22,12 +22,43 @@
    "year": 1842,
    "year_to": 1844,
    "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1848,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1870,
+   "months": "VII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1894,
+   "months": "VII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "page": "56–57",
+   "by": "bammalus"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

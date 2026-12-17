@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3349",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3349",
+ "signature": "482",
+ "parish": "Letovice",
+ "records": {
+  "N": "1856–1882"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "place": "Babolky",
+   "by": "bammalus"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1865,
+   "months": "IV",
+   "by": "bammalus"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1867,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 336,
+   "type": "N",
+   "place": "Vranová",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

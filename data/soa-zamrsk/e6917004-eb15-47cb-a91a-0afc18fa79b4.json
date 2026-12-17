@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "Z",
+   "year": 1790,
+   "months": "XII",
+   "by": "bammalus"
+  },
+  {
    "scan": 31,
    "type": "Z",
    "year": 1784,
@@ -55,6 +62,13 @@
   {
    "scan": 56,
    "type": "Z",
+   "year": 1785,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
    "place": "Osečnice",
    "year": 1784,
    "year_to": 1786,
@@ -62,13 +76,6 @@
    "page": "fol. 1",
    "note": "vpravo začátek oddílu Osečnice",
    "by": "kosarlukascz"
-  },
-  {
-   "scan": 56,
-   "type": "Z",
-   "year": 1785,
-   "months": "VII",
-   "by": "matriky-index"
   },
   {
    "scan": 57,
@@ -98,6 +105,13 @@
    "year_to": 1794,
    "page": "fol. 6–7",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1796,
+   "months": "IX",
+   "by": "bammalus"
   },
   {
    "scan": 60,
@@ -156,6 +170,10 @@
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

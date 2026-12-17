@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "15349",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/15349",
+ "signature": "4611",
+ "parish": "Slavičín",
+ "records": {
+  "O": "1900–1949"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1900,
+   "by": "bammalus"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1901,
+   "by": "bammalus"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1902,
+   "by": "bammalus"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1902,
+   "by": "bammalus"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1903,
+   "by": "bammalus"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1903,
+   "by": "bammalus"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1904,
+   "by": "bammalus"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1904,
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

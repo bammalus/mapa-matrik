@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4567",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4567",
+ "signature": "4580",
+ "parish": "Slavičín",
+ "records": {
+  "N": "1784–1806"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1787,
+   "months": "IV",
+   "place": "Rokytnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1787,
+   "months": "XII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1784,
+   "place": "Divnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1794,
+   "months": "VIII",
+   "place": "Divnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1796,
+   "months": "VII",
+   "place": "Divnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1804,
+   "months": "VIII",
+   "place": "Divnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1806,
+   "place": "Divnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1788,
+   "place": "Lipová",
+   "by": "bammalus"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1793,
+   "place": "Lipová",
+   "by": "bammalus"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1793,
+   "months": "V",
+   "place": "Rokytnice",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

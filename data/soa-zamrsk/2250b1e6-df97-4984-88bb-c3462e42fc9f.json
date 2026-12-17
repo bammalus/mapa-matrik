@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2250b1e6-df97-4984-88bb-c3462e42fc9f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2250b1e6-df97-4984-88bb-c3462e42fc9f",
+ "signature": "84-3",
+ "parish": "Lanžov",
+ "records": {
+  "N": "1767–1784",
+  "O": "1767–1784",
+  "Z": "1767–1784"
+ },
+ "scans": 282,
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1769,
+   "months": "VIII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1776,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1771,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1773,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1781,
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

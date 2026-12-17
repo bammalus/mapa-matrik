@@ -55,6 +55,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 63,
+   "type": "N",
+   "year": 1774,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
    "scan": 81,
    "type": "N",
    "year": 1780,
@@ -88,12 +95,23 @@
    "year": 1760,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1760,
+   "months": "XI",
+   "by": "bammalus"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

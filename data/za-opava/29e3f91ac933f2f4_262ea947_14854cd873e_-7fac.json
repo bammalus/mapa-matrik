@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:262ea947:14854cd873e:-7fac",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:262ea947:14854cd873e:-7fac",
+ "signature": "Ch VI 29",
+ "parish": "Litovel",
+ "records": {
+  "N": "1888–1917",
+  "iN": "1888–1917"
+ },
+ "scans": 691,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1903,
+   "place": "město",
+   "page": "fol. 149",
+   "by": "bammalus"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1905,
+   "months": "IV",
+   "page": "fol. 160",
+   "place": "město",
+   "by": "bammalus"
+  },
+  {
+   "scan": 390,
+   "type": "N",
+   "year": 1904,
+   "place": "Olomoucké předměstí",
+   "by": "bammalus"
+  },
+  {
+   "scan": 685,
+   "type": "iN",
+   "year": 1901,
+   "year_to": 1908,
+   "letters": "S",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

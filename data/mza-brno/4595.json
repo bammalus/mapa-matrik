@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4595",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4595",
+ "signature": "4629",
+ "parish": "Slavičín",
+ "records": {
+  "Z": "1845–1877"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1855,
+   "months": "VIII",
+   "place": "Slavičín",
+   "by": "bammalus"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1877,
+   "months": "V",
+   "place": "Slavičín",
+   "by": "bammalus"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1850,
+   "months": "VIII",
+   "place": "Rokytnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1861,
+   "months": "X",
+   "place": "Rokytnice",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

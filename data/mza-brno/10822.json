@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10822",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10822",
+ "signature": "4630",
+ "parish": "Slavičín",
+ "records": {
+  "Z": "1878–1937"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1886,
+   "months": "III",
+   "page": "14",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

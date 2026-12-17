@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be917e4c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be917e4c-f13c-102f-8255-0050568c0263",
+ "signature": "SO III 2",
+ "parish": "Michálkovice",
+ "records": {
+  "O": "1901–1939",
+  "iO": "1901–1939"
+ },
+ "points": [
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1910,
+   "months": "V",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

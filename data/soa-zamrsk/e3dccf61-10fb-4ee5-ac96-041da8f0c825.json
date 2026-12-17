@@ -19,6 +19,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 148,
+   "type": "N",
+   "year": 1765,
+   "months": "IV",
+   "by": "bammalus"
+  },
+  {
    "scan": 152,
    "type": "N",
    "year": 1765,
@@ -31,6 +38,14 @@
    "year": 1780,
    "months": "VIII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 316,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "page": "344",
+   "by": "bammalus"
   },
   {
    "scan": 350,
@@ -51,6 +66,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

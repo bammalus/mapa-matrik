@@ -32,6 +32,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 28,
+   "type": "O",
+   "year": 1793,
+   "months": "I",
+   "by": "bammalus"
+  },
+  {
    "scan": 32,
    "type": "O",
    "year": 1797,
@@ -67,6 +74,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 51,
+   "type": "O",
+   "year": 1797,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
    "scan": 53,
    "type": "O",
    "year": 1803,
@@ -86,6 +100,13 @@
    "year": 1791,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1810,
+   "months": "II",
+   "by": "bammalus"
   },
   {
    "scan": 74,
@@ -197,6 +218,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

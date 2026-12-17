@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "807",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/807",
+ "signature": "11842",
+ "parish": "Pitín",
+ "records": {
+  "Z": "1860–1912"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "Z",
+   "year": 1860,
+   "by": "bammalus"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1863,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1864,
+   "months": "I",
+   "by": "bammalus"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1866,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
+   "scan": 143,
+   "type": "iZ",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

@@ -261,6 +261,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 41,
+   "type": "O",
+   "year": 1724,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
    "scan": 52,
    "type": "O",
    "year": 1732,
@@ -663,6 +670,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

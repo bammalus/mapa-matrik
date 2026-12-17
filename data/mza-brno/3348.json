@@ -18,6 +18,12 @@
    "by": "matriky-index"
   },
   {
+   "scan": 49,
+   "type": "N",
+   "place": "Vranová",
+   "by": "bammalus"
+  },
+  {
    "scan": 119,
    "type": "N",
    "year": 1838,
@@ -44,6 +50,19 @@
    "year": 1842,
    "place": "Skrchov",
    "by": "theczechr"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1839,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "place": "Babolky",
+   "by": "bammalus"
   },
   {
    "scan": 185,
@@ -82,6 +101,10 @@
   {
    "by": "theczechr",
    "date": "2026-12-01"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

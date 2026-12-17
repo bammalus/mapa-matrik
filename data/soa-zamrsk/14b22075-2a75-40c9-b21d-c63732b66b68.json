@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "14b22075-2a75-40c9-b21d-c63732b66b68",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/14b22075-2a75-40c9-b21d-c63732b66b68",
+ "signature": "20-5",
+ "parish": "Červený Kostelec",
+ "records": {
+  "N": "1815–1833",
+  "O": "1815–1833",
+  "Z": "1815–1833"
+ },
+ "scans": 100,
+ "points": [
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1824,
+   "months": "VI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1821,
+   "months": "VIII",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

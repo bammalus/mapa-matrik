@@ -25,6 +25,20 @@
    "by": "matriky-index"
   },
   {
+   "scan": 19,
+   "type": "O",
+   "year": 1763,
+   "months": "V",
+   "by": "bammalus"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
    "scan": 66,
    "type": "O",
    "year": 1777,
@@ -46,6 +60,20 @@
    "by": "matriky-index"
   },
   {
+   "scan": 178,
+   "type": "O",
+   "year": 1792,
+   "months": "IX",
+   "by": "bammalus"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1809,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
    "scan": 202,
    "type": "O",
    "year": 1792,
@@ -64,6 +92,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

@@ -18,6 +18,20 @@
    "by": "pe-pan"
   },
   {
+   "scan": 17,
+   "type": "N",
+   "year": 1791,
+   "months": "IX",
+   "by": "bammalus"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1793,
+   "months": "III",
+   "by": "bammalus"
+  },
+  {
    "scan": 75,
    "type": "N",
    "year": 1784,
@@ -119,6 +133,13 @@
   {
    "scan": 89,
    "type": "N",
+   "year": 1786,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 89,
+   "type": "N",
    "place": "Lomy",
    "year": 1784,
    "year_to": 1786,
@@ -126,13 +147,6 @@
    "page": "fol. 1–2",
    "note": "začátek oddílu vsi",
    "by": "kosarlukascz"
-  },
-  {
-   "scan": 89,
-   "type": "N",
-   "year": 1786,
-   "months": "V",
-   "by": "matriky-index"
   },
   {
    "scan": 90,
@@ -143,6 +157,20 @@
    "months": "II–XI",
    "page": "fol. 3–4",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1793,
+   "months": "VIII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1795,
+   "months": "IX",
+   "by": "bammalus"
   },
   {
    "scan": 97,
@@ -165,17 +193,17 @@
   {
    "scan": 101,
    "type": "N",
-   "place": "Netřeba",
-   "note": "začátek oddílu vsi",
+   "place": "Lomy",
+   "year": 1808,
+   "months": "III–V",
+   "page": "fol. 25–26",
    "by": "kosarlukascz"
   },
   {
    "scan": 101,
    "type": "N",
-   "place": "Lomy",
-   "year": 1808,
-   "months": "III–V",
-   "page": "fol. 25–26",
+   "place": "Netřeba",
+   "note": "začátek oddílu vsi",
    "by": "kosarlukascz"
   },
   {
@@ -216,6 +244,13 @@
   },
   {
    "scan": 131,
+   "type": "blank",
+   "page": "fol. 27",
+   "note": "prázdný konec předchozí vsi",
+   "by": "kosarlukascz"
+  },
+  {
+   "scan": 131,
    "type": "N",
    "place": "Osečnice",
    "year": 1784,
@@ -223,13 +258,6 @@
    "months": "VI–III",
    "page": "fol. 1",
    "note": "začátek oddílu vsi",
-   "by": "kosarlukascz"
-  },
-  {
-   "scan": 131,
-   "type": "blank",
-   "page": "fol. 27",
-   "note": "prázdný konec předchozí vsi",
    "by": "kosarlukascz"
   },
   {
@@ -308,6 +336,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

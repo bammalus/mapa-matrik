@@ -55,12 +55,28 @@
    "year": 1802,
    "place": "Skrchov",
    "by": "theczechr"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1792,
+   "by": "bammalus"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "place": "Babolky",
+   "by": "bammalus"
   }
  ],
  "sources": [
   {
    "by": "theczechr",
    "date": "2026-12-02"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

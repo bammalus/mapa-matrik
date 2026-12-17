@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be98c8b4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be98c8b4-f13c-102f-8255-0050568c0263",
+ "signature": "Zá I 29",
+ "parish": "Zábřeh na Moravě",
+ "records": {
+  "N": "1894–1912",
+  "Z": "1894–1912",
+  "O": "1894–1912",
+  "iN": "1894–1912",
+  "iO": "1894–1912",
+  "iZ": "1894–1912"
+ },
+ "scans": 300,
+ "points": [
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1898,
+   "months": "I",
+   "page": "39",
+   "by": "bammalus"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1910,
+   "months": "I",
+   "page": "153",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

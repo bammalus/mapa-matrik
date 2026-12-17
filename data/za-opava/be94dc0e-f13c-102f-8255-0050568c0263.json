@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94dc0e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94dc0e-f13c-102f-8255-0050568c0263",
+ "signature": "Mh III 9",
+ "parish": "Bouzov",
+ "records": {
+  "O": "1837–1900"
+ },
+ "scans": 320,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 272,
+   "type": "O",
+   "year": 1849,
+   "year_to": 1851,
+   "place": "Olešnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 279,
+   "type": "O",
+   "year": 1862,
+   "place": "Olešnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1863,
+   "place": "Olešnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 282,
+   "type": "O",
+   "year": 1865,
+   "year_to": 1866,
+   "place": "Olešnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 283,
+   "type": "O",
+   "year": 1866,
+   "year_to": 1868,
+   "place": "Olešnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 284,
+   "type": "O",
+   "year": 1868,
+   "year_to": 1869,
+   "place": "Olešnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 285,
+   "type": "O",
+   "year": 1869,
+   "year_to": 1872,
+   "place": "Olešnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 286,
+   "type": "O",
+   "year": 1873,
+   "year_to": 1874,
+   "place": "Olešnice",
+   "by": "bammalus"
+  },
+  {
+   "scan": 287,
+   "type": "O",
+   "year": 1874,
+   "months": "VI",
+   "place": "Bouzov",
+   "year_to": 1876,
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

@@ -32,6 +32,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 15,
+   "type": "N",
+   "year": 1727,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
    "scan": 17,
    "type": "N",
    "year": 1726,
@@ -601,6 +608,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

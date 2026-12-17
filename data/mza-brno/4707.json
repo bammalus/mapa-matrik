@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4707",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4707",
+ "signature": "4710",
+ "parish": "Štípa",
+ "records": {
+  "N": "1761–1784",
+  "O": "1761–1784",
+  "Z": "1761–1784"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1761,
+   "by": "bammalus"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1768,
+   "by": "bammalus"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1771,
+   "months": "VI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1783,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1784,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1761,
+   "by": "bammalus"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1772,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1783,
+   "months": "II",
+   "by": "bammalus"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1761,
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

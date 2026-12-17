@@ -19,6 +19,48 @@
    "by": "vmachek"
   },
   {
+   "scan": 33,
+   "type": "O",
+   "year": 1769,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1773,
+   "months": "V",
+   "by": "bammalus"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1774,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1776,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1777,
+   "months": "V",
+   "by": "bammalus"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1778,
+   "months": "I",
+   "by": "bammalus"
+  },
+  {
    "scan": 86,
    "type": "Z",
    "year": 1759,
@@ -74,6 +116,20 @@
    "type": "Z",
    "page": "218–219",
    "by": "vmachek"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1782,
+   "months": "XII",
+   "by": "bammalus"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1783,
+   "months": "IV",
+   "by": "bammalus"
   }
  ],
  "sources": [
@@ -88,6 +144,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }

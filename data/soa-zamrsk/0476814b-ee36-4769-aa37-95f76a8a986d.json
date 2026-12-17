@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0476814b-ee36-4769-aa37-95f76a8a986d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0476814b-ee36-4769-aa37-95f76a8a986d",
+ "signature": "2644",
+ "parish": "Pardubice",
+ "records": {
+  "N": "1872–1880"
+ },
+ "scans": 291,
+ "points": [
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1874,
+   "months": "V",
+   "by": "bammalus"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1875,
+   "months": "VI",
+   "page": "106",
+   "by": "bammalus"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1876,
+   "months": "IX",
+   "by": "bammalus"
+  },
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1878,
+   "months": "VII",
+   "page": "213",
+   "by": "bammalus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
+  }
+ ]
+}

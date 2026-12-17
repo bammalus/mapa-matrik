@@ -18,6 +18,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 146,
+   "type": "N",
+   "year": 1760,
+   "months": "X",
+   "by": "bammalus"
+  },
+  {
    "scan": 235,
    "type": "N",
    "year": 1766,
@@ -44,6 +51,13 @@
    "year": 1767,
    "months": "VIII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 247,
+   "type": "N",
+   "year": 1767,
+   "months": "VIII",
+   "by": "bammalus"
   },
   {
    "scan": 254,
@@ -95,6 +109,20 @@
    "by": "pe-pan"
   },
   {
+   "scan": 300,
+   "type": "N",
+   "year": 1774,
+   "months": "I",
+   "by": "bammalus"
+  },
+  {
+   "scan": 310,
+   "type": "N",
+   "year": 1774,
+   "months": "XI",
+   "by": "bammalus"
+  },
+  {
    "scan": 321,
    "type": "N",
    "year": 1776,
@@ -120,6 +148,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "bammalus",
+   "date": "2026-12-17"
   }
  ]
 }
